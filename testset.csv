@@ -1,0 +1,21 @@
+﻿id,type,question,expected_answer,expected_pages,checked_in_pdf
+1,simple,By when must I report a defect to the installer?,"Immediately, at the latest 7 calendar days after discovering it",betrieb_2019:17,yes
+2,simple,What maintenance interval does the law require for a solar plant?,None. There is no legal duty and no fixed interval,betrieb_2019:19,yes
+3,simple,What water should be used to clean solar modules?,"Only demineralised water or rainwater, without detergent",betrieb_2019:30,yes
+4,simple,Below which roof pitch may modules need regular cleaning?,Below 10 degrees,betrieb_2019:30,yes
+5,simple,How many care visits per year should be planned for a solar plant on a green roof?,One to two per year,betrieb_2019:32,yes
+6,simple,What does a common performance guarantee for modules promise?,90% of rated power after 10 years and 80% after 25 years,betrieb_2019:15,yes
+7,simple,When does powerline communication for monitoring work reliably?,Only within the same circuit (fuse group),betrieb_2019:11,yes
+8,simple,What module tilt is recommended in the Alps so that snow slides off?,At least 60 degrees,alpin_2025:27,yes
+9,simple,How much ground clearance is recommended in regions with a lot of snow?,At least 2.5 metres,alpin_2025:29,yes
+10,simple,What minimum annual production must a large plant reach under Art. 71a of the Energy Act?,10 GWh per year  of which 500 kWh per kW in the winter half-year,alpin_2025:12,yes
+11,combined,"What is the best season for maintenance, and what should be done before the warranty period ends?","Main production season, when sunlight is strong enough for valid measurements. Have the plant checked before the warranty ends",betrieb_2019:26; betrieb_2019:19,yes
+12,combined,"After a hailstorm: will monitoring show broken glass, and which insurance commonly covers the damage?","Not reliably, so check visually. Building insurance commonly covers hail",betrieb_2019:17; betrieb_2019:19|21,yes
+13,combined,"Snow on the modules: what should owners avoid doing, and how can the design of an alpine plant help?","Do not clear snow with brooms or shovels (fall risk, damage). Steep tilt of at least 60 degrees lets snow slide off",betrieb_2019:31; alpin_2025:27,yes
+14,combined,"Is maintenance needed at fixed intervals, and what makes wear worse for plants in the Alps?","No fixed interval (2019 guide). Alpine wear: temperature cycles, wind, moisture, UV, snow loads, rockfall, limited access (2025 guide)",betrieb_2019:19; alpin_2025:49,yes
+15,combined,"What can monitoring detect in general, and what extra monitoring is useful in the mountains?","General: shading, soiling, module or inverter defects, insulation faults, communication failures. Mountains: snow-height markers, webcams, extra sensors, redundancy",betrieb_2019:13; alpin_2025:50,yes
+16,not_in_guides,How often should the oil in a transformer be tested?,Not in the guides,,yes
+17,not_in_guides,How often should wind turbine blades be inspected?,Not in the guides,,yes
+18,not_in_guides,What torque is needed for the cable connections on a transformer?,Not in the guides,,yes
+19,not_in_guides,How often should the bearings of a hydropower turbine be greased?,Not in the guides,,yes
+20,not_in_guides,How long is the warranty on a heat pump?,Not in the guides,,yes
