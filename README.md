@@ -6,12 +6,12 @@ Ask a question in English or German. The assistant answers from two German PDF g
 
 ## Sources
 
-Download both and save them in `manuals/` under these names. The PDFs are not part of this repository.
+Create a folder called `manuals` next to `assistant.py`, download both guides and save them there under these names. The PDFs are not part of this repository.
 
 | Save as | Guide |
 |---|---|
-| `betrieb_2019.pdf` | [Leitfaden Betriebsführung Photovoltaik](https://pubdb.bfe.admin.ch/de/publication/download/9862), August 2019 |
-| `alpin_2025.pdf` | [Leitfaden zu PV-Kraftwerken in den Alpen](https://www.swissolar.ch/01_wissen/fachwissen/photovoltaik/leitfaeden/250211_leitfaden_alpine-pv-kraftwerke.pdf), April 2025 |
+| `9862-2019.08.07_Leitfaden_Betriebsführung_Final_DE.pdf` | [Leitfaden Betriebsführung Photovoltaik](https://pubdb.bfe.admin.ch/de/publication/download/9862), August 2019 |
+| `250211_leitfaden_alpine-pv-kraftwerke.pdf` | [Leitfaden zu PV-Kraftwerken in den Alpen](https://www.swissolar.ch/01_wissen/fachwissen/photovoltaik/leitfaeden/250211_leitfaden_alpine-pv-kraftwerke.pdf), April 2025 |
 
 ## Setup
 
